@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LÊ DI — Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=DM+Serif+Display&display=swap" rel="stylesheet">
+</head>
+<body>
+  <!-- Paper Texture Overlay -->
+  <div class="paper-texture"></div>
+
+  <!-- Floating Navigation -->
+  <nav class="nav">
+    <div class="nav-brand">✦ LÊ DI ✦</div>
+    <ul class="nav-links">
+      <li><a href="#home" class="nav-link">Home</a></li>
+      <li><a href="#works" class="nav-link">Works</a></li>
+      <li><a href="#tools" class="nav-link">Tools</a></li>
+      <li><a href="#about" class="nav-link">About</a></li>
+      <li><a href="#contact" class="nav-link">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- Hero -->
+  <section id="home" class="hero">
+    <div class="hero-content">
+      <div class="hero-sparkle">✧</div>
+      <h1 class="hero-title">LÊ DI</h1>
+      <p class="hero-subtitle">Art & Tech Student • Designer • Event Curator</p>
+      <div class="hero-decoration">
+        <span class="deco-star">⋆</span>
+        <span class="deco-heart">♡</span>
+        <span class="deco-star">✦</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Works Section with Stacked Posters -->
+  <section id="works" class="works">
+    <h2 class="section-title">
+      <span class="title-decoration">✧</span>
+      My Projects
+      <span class="title-decoration">✧</span>
+    </h2>
+    <div class="poster-container">
+      <div class="poster-stack">
+        <!-- Example with gallery: Add multiple images separated by commas in data-gallery -->
+        <div class="poster" data-index="0">
+          <div class="poster-inner">
+            <img src="./images/posters/p1.png" alt="Project 1" 
+                 data-title="SMD Oday: Pixie Wings" 
+                 data-category="Graphic Design & Event Organizer" 
+                 data-tools="Illustrator" 
+                 data-description="A dreamy visual poster series exploring soft aesthetics and fairy-like compositions."
+                 data-gallery="./images/posters/p1.png, ./images/posters/p1-2.png, ./images/posters/p1-3.png">
+            <div class="poster-overlay">
+              <h3>SMD Oday: Pixie Wings</h3>
+              <p>Graphic Design</p>
+            </div>
+          </div>
+        </div>
+        <div class="poster" data-index="1">
+          <div class="poster-inner">
+            <img src="./images/posters/p2.png" alt="Project 2" 
+                 data-title="EverGlow" 
+                 data-category="Graphic Design" 
+                 data-tools="Illustrator" 
+                 data-description="An fairytale flower inspired by Rapunzel."
+                 data-gallery="./images/posters/p2.png">
+            <div class="poster-overlay">
+              <h3>EverGlow</h3>
+              <p>Graphic Design</p>
+            </div>
+          </div>
+        </div>
+        <div class="poster" data-index="2">
+          <div class="poster-inner">
+            <img src="./images/posters/p3.png" alt="Project 3" 
+                 data-title="Echoverse" 
+                 data-category="Illustration" 
+                 data-tools="Procreate, Photoshop" 
+                 data-description="What if music can connect the universe? A dreamy illustration exploring sound waves and cosmic vibes."
+                 data-gallery="./images/posters/p3.png, ./images/posters/p3-2.png">
+            <div class="poster-overlay">
+              <h3>Echoverse</h3>
+              <p>Illustration</p>
+            </div>
+          </div>
+        </div>
+        <div class="poster" data-index="3">
+          <div class="poster-inner">
+            <img src="./images/posters/p4.png" alt="Project 4" 
+                 data-title="Mến" 
+                 data-category="Graphic Design" 
+                 data-tools="Illustrator" 
+                 data-description="Charity event where love is above all. A poster design conveying warmth and compassion."
+                 data-gallery="./images/posters/p4.png">
+            <div class="poster-overlay">
+              <h3>Mến</h3>
+              <p>Graphic Design</p>
+            </div>
+          </div>
+        </div>
+        <div class="poster" data-index="4">
+          <div class="poster-inner">
+            <img src="./images/posters/p5.png" alt="Project 5" 
+                 data-title="Bóng trăng đáy nước" 
+                 data-category="Graphic Design" 
+                 data-tools="Illustrator" 
+                 data-description="Literature contest poster inspired by poetic imagery of moonlight reflecting on water."
+                 data-gallery="./images/posters/p5.png">
+            <div class="poster-overlay">
+              <h3>Bóng trăng đáy nước</h3>
+              <p>Graphic Design</p>
+            </div>
+          </div>
+        </div>
+        <div class="poster" data-index="5">
+          <div class="poster-inner">
+            <img src="./images/posters/p6.png" alt="Project 6" 
+                 data-title="Tri ân" 
+                 data-category="Graphic Design" 
+                 data-tools="Illustrator" 
+                 data-description="A fairytale ending for the season and a warm goodbye with graphic design team."
+                 data-gallery="./images/posters/p6.png">
+            <div class="poster-overlay">
+              <h3>Tri ân</h3>
+              <p>Graphic Design</p>
+            </div>
+          </div>
+        </div>
+        <div class="poster" data-index="6">
+          <div class="poster-inner">
+            <img src="./images/posters/p7.png" alt="Project 7" 
+                 data-title="Đời - Kiều" 
+                 data-category="Graphic Design & Illustration" 
+                 data-tools="Illustrator, Photoshop, Procreate" 
+                 data-description="One of the cards in the Kiều series, coming soon..."
+                 data-gallery="./images/posters/p7.png">
+            <div class="poster-overlay">
+              <h3>Đời - Kiều</h3>
+              <p>Graphic Design & Illustration</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Tools Section - Now uses images instead of SVG -->
+  <section id="tools" class="tools">
+    <h2 class="section-title">
+      <span class="title-decoration">✦</span>
+      My Toolkit
+      <span class="title-decoration">✦</span>
+    </h2>
+    <div class="tools-grid">
+      <div class="tool-card" data-tool="0">
+        <div class="tool-icon">
+          <img src="./images/tools/illustrator.png" alt="Illustrator">
+        </div>
+        <h3>Illustrator</h3>
+        <p>Vector Magic</p>
+      </div>
+      <div class="tool-card" data-tool="1">
+        <div class="tool-icon">
+          <img src="./images/tools/photoshop.png" alt="Photoshop">
+        </div>
+        <h3>Photoshop</h3>
+        <p>Photo Editing</p>
+      </div>
+      <div class="tool-card" data-tool="2">
+        <div class="tool-icon">
+          <img src="./images/tools/indesign.png" alt="InDesign">
+        </div>
+        <h3>InDesign</h3>
+        <p>Layout Design</p>
+      </div>
+      <div class="tool-card" data-tool="3">
+        <div class="tool-icon">
+          <img src="./images/tools/vscode.png" alt="VS Code">
+        </div>
+        <h3>VS Code</h3>
+        <p>Coding</p>
+      </div>
+      <div class="tool-card" data-tool="4">
+        <div class="tool-icon">
+          <img src="./images/tools/blender.png" alt="Blender">
+        </div>
+        <h3>Blender</h3>
+        <p>3D Design</p>
+      </div>
+      <div class="tool-card" data-tool="5">
+        <div class="tool-icon">
+          <img src="./images/tools/procreate.png" alt="Procreate">
+        </div>
+        <h3>Procreate</h3>
+        <p>Digital Illustration</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="about">
+    <h2 class="section-title">
+      <span class="title-decoration">♡</span>
+      About Me
+      <span class="title-decoration">♡</span>
+    </h2>
+    <div class="about-content">
+      <p class="about-text">
+        I'm <strong>LÊ DI</strong> — a sophomore in ArtTech major with a passion for blending 
+        <strong>art, design, and technology</strong>. My work focuses on creating dreamy visual 
+        communications and interactive designs that feel soft, ethereal, and playful.
+      </p>
+      <p class="about-text">
+        From <span class="highlight">graphic design</span> to <span class="highlight">creative coding</span> 
+        and <span class="highlight">event curation</span>, I love exploring the intersection of 
+        beauty and functionality ✧
+      </p>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="contact">
+    <h2 class="section-title">
+      <span class="title-decoration">✦</span>
+      Let's Connect
+      <span class="title-decoration">✦</span>
+    </h2>
+    <p class="contact-text">Let's collaborate or create something magical together 💌</p>
+    <a href="mailto:dile.31241022124@st.ueh.edu.vn" class="contact-email">dile.31241022124@st.ueh.edu.vn</a>
+    <div class="contact-decoration">
+      <span>⋆</span>
+      <span>✧</span>
+      <span>♡</span>
+      <span>✦</span>
+    </div>
+  </section>
+
+  <!-- Modal with Gallery Support -->
+  <div id="modal" class="modal">
+    <div class="modal-overlay"></div>
+    <div class="modal-content">
+      <button class="modal-close">✕</button>
+      <div class="modal-inner">
+        <div class="modal-gallery">
+          <!-- Images will be dynamically inserted here -->
+          <div class="gallery-nav">
+            <button class="gallery-btn gallery-prev">‹</button>
+            <button class="gallery-btn gallery-next">›</button>
+          </div>
+          <div class="gallery-dots"></div>
+        </div>
+        <div class="modal-info">
+          <h3 class="modal-title"></h3>
+          <p class="modal-category"></p>
+          <p class="modal-description"></p>
+          <p class="modal-tools"></p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
